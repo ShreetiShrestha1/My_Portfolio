@@ -1,0 +1,19 @@
+.header { position: fixed; top: 0; left: 0; width: 100%; padding: 2rem 6%; background: rgba(253,252,248,0.95); backdrop-filter: blur(20px); display: flex; justify-content: space-between; align-items: center; z-index: 100; border-bottom: 1px solid #ddd8c4; transition: box-shadow 0.3s; }
+.header:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+.logo { display: flex; align-items: center; gap: 1.2rem; font-size: 2.4rem; font-weight: 800; color: var(--text); transition: 0.3s; cursor: pointer; white-space: nowrap; }
+.logo:hover { transform: scale(1.05); }
+.logo-circle { width: 4rem; height: 4rem; background: var(--text); color: var(--bg); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 700; flex-shrink: 0; }
+.logo .accent { color: var(--accent); }
+.navbar { display: flex; align-items: center; gap: 2.5rem; }
+.navbar a { font-size: 1.5rem; color: var(--text); font-weight: 500; transition: 0.3s; border-bottom: 3px solid transparent; cursor: pointer; white-space: nowrap; padding-bottom: 2px; }
+.navbar a:hover, .navbar a.active { color: var(--accent); border-bottom-color: var(--accent); }
+.menu-btn { font-size: 3rem; color: var(--accent); display: none; cursor: pointer; background: none; border: none; }
+.mobile-nav { display: none; position: fixed; top: 0; right: 0; width: 60%; max-width: 280px; height: 100vh; background: var(--bg); border-left: 2px solid var(--accent); z-index: 200; padding: 8rem 3rem; flex-direction: column; gap: 3rem; transform: translateX(100%); transition: transform 0.35s ease; }
+.mobile-nav.open { transform: translateX(0); }
+.mobile-nav a { font-size: 2rem; color: var(--text); font-weight: 500; transition: color 0.2s; cursor: pointer; }
+.mobile-nav a:hover, .mobile-nav a.active { color: var(--accent); }
+.close-btn { position: absolute; top: 2rem; right: 2rem; background: none; border: none; color: var(--accent); font-size: 2.8rem; cursor: pointer; }
+.overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.35); z-index: 150; }
+.overlay.open { display: block; }
+
+@media (max-width: 768px) { .navbar { display: none; } .menu-btn { display: block; } .mobile-nav { display: flex; } }

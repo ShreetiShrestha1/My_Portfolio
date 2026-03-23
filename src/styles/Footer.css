@@ -1,0 +1,8 @@
+footer { background: #111; padding: 2rem 6%; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.06); flex-wrap: wrap; gap: 1rem; width: 100%; }
+.footer-logo { font-size: 2.2rem; font-weight: 700; color: var(--main); font-family: 'Georgia', serif; }
+footer p { font-size: 1.4rem; color: rgba(255,255,255,0.4); }
+.footer-socials { display: flex; gap: 1.5rem; }
+.footer-socials a { color: rgba(255,255,255,0.4); font-size: 2.2rem; transition: all 0.2s; }
+.footer-socials a:hover { color: var(--main); transform: translateY(-3px); }
+
+@media (max-width: 768px) { footer { flex-direction: column; text-align: center; } }

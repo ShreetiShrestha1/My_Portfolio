@@ -1,0 +1,41 @@
+.education { background: var(--bg); }
+.timeline { position: relative; max-width: 900px; padding-left: 3rem; margin-top: 1rem; }
+.timeline::before { content: ''; position: absolute; left: 0; top: 0; width: 2px; height: 100%; background: linear-gradient(to bottom, var(--main), var(--accent)); border-radius: 2px; }
+.timeline-item { position: relative; padding: 0 0 4.5rem 3rem; }
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-dot { position: absolute; left: -1rem; top: 0.4rem; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg); box-shadow: 0 0 0 3px var(--main); transition: transform 0.3s; }
+.timeline-item:hover .timeline-dot { transform: scale(1.3); }
+.timeline-content { background: white; border: 1px solid #e0ddd5; border-radius: 1.2rem; padding: 2.5rem; transition: all 0.3s; }
+.timeline-item:hover .timeline-content { border-color: var(--main); box-shadow: 0 10px 30px rgba(105,124,112,0.15); transform: translateX(6px); }
+.timeline-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 1rem; }
+.timeline-year { font-size: 1.2rem; font-weight: 600; color: var(--accent); letter-spacing: 0.1em; text-transform: uppercase; display: inline-block; background: var(--light); padding: 0.4rem 1.2rem; border-radius: 2rem; }
+.timeline-gpa { font-size: 1.2rem; font-weight: 700; color: white; background: var(--accent); padding: 0.4rem 1.2rem; border-radius: 2rem; }
+.timeline-degree { font-size: 1.9rem; font-weight: 700; color: var(--text); margin-bottom: 0.5rem; }
+.timeline-school { font-size: 1.5rem; color: var(--main); font-weight: 600; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.6rem; }
+.timeline-school::before { content: '*'; font-size: 1.4rem; }
+.timeline-desc { font-size: 1.4rem; color: #666; line-height: 1.7; }
+.courses-section { margin-top: 6rem; }
+.courses-header { margin-bottom: 2.5rem; }
+.courses-header h3 { font-size: 2.8rem; font-weight: 700; font-family: 'Georgia', serif; margin-bottom: 0.5rem; }
+.courses-header p { font-size: 1.5rem; color: #888; }
+.courses-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.course-card { background: white; border: 1px solid #e0ddd5; border-radius: 1.2rem; padding: 2rem; display: flex; flex-direction: column; gap: 1.2rem; transition: all 0.3s; }
+.course-card:hover { border-color: var(--main); box-shadow: 0 8px 24px rgba(105,124,112,0.15); transform: translateY(-4px); }
+.course-icon { width: 5rem; height: 5rem; border-radius: 1rem; display: flex; align-items: center; justify-content: center; background: var(--light); flex-shrink: 0; }
+.course-icon i { font-size: 3rem; }
+.course-info h4 { font-size: 1.6rem; font-weight: 700; color: var(--text); margin-bottom: 0.3rem; line-height: 1.4; }
+.course-platform { font-size: 1.1rem; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem; display: block; }
+.course-desc { font-size: 1.3rem; color: #666; line-height: 1.6; }
+.platforms-section { margin-top: 4rem; }
+.platforms-title { font-size: 2rem; font-weight: 700; color: var(--text); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 1rem; }
+.platforms-title::after { content: ''; flex: 1; height: 1px; background: #ddd8c4; }
+.platforms-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; max-width: 600px; }
+.platform-card { background: white; border: 2px solid var(--main); border-radius: 1.2rem; padding: 2rem 1.5rem; text-align: center; transition: all 0.3s; display: flex; flex-direction: column; align-items: center; gap: 0.8rem; }
+.platform-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(105,124,112,0.2); border-color: var(--accent); background: var(--light); }
+.platform-icon i { font-size: 3.5rem; }
+.platform-name { font-size: 1.4rem; font-weight: 700; color: var(--text); }
+.platform-desc { font-size: 1.1rem; color: #888; }
+
+@media (max-width: 1200px) { .courses-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) { .courses-grid { grid-template-columns: 1fr; } .timeline { padding-left: 2rem; } .timeline-item { padding-left: 2rem; } .platforms-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 480px) { .timeline-degree { font-size: 1.7rem; } }

@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --main: #98AA9D;
+  --mist: #B3C9D6;
+  --bg: #FDFCF8;
+  --text: #2D3536;
+  --accent: #697C70;
+  --light: #E8EDE9;
+}
+html { scroll-behavior: smooth; font-size: 62.5%; overflow-x: hidden; width: 100%; }
+body { background: var(--bg); color: var(--text); font-family: 'Poppins', sans-serif; width: 100%; overflow-x: hidden; }
+a { text-decoration: none; color: inherit; }
+img { display: block; max-width: 100%; }
+
+section { width: 100%; padding: 10rem 6%; }
+.section-label { font-size: 1.2rem; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; color: var(--main); margin-bottom: 1rem; display: block; }
+.section-divider { width: 50px; height: 2px; background: var(--accent); margin-bottom: 2.5rem; }
+.sec-title { font-size: clamp(4rem, 5vw, 7rem); font-weight: 700; line-height: 1.2; margin-bottom: 1.5rem; font-family: 'Georgia', serif; }
+
+.btn { display: inline-block; padding: 1rem 2.8rem; background: var(--accent); border-radius: 4rem; font-size: 1.6rem; color: white; font-weight: 600; border: 2px solid var(--accent); transition: all 0.3s; cursor: pointer; margin-right: 1rem; font-family: 'Poppins', sans-serif; }
+.btn:hover { background: transparent; color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(105,124,112,0.3); }
+.btn-outline { background: transparent; color: var(--accent); }
+.btn-outline:hover { background: var(--accent); color: white; }
+
+@media (max-width: 480px) { section { padding: 8rem 5%; } }
